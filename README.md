@@ -59,7 +59,7 @@ Microsoft Lists / SharePoint / Excel / outras fontes autorizadas
              Visões, filtros e relacionamentos
 ```
 
-A versão pública **não deve executar fluxos corporativos**. Seu propósito é demonstrar a experiência de navegação, os conceitos de arquitetura e as capacidades desenvolvidas.
+Essa versão pública tem como propósito demonstrar a experiência de navegação, os conceitos de arquitetura e as capacidades desenvolvidas.
 
 ## Tecnologias e conceitos
 
