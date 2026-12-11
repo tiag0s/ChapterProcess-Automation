@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'; frame-src 'none';"><title>ChapterProcess-Automation · Demonstração pública</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<a class="skip" href="#main">Ir para o conteúdo principal</a>
+<div class="app">
+<header class="topbar">
+<button aria-label="Abrir menu" class="icon-btn menu-btn" id="menuBtn"></button>
+<div aria-label="ChapterProcess-Automation" class="brand"><div><strong>ChapterProcess-Automation</strong><span>Demonstração pública · dados fictícios</span></div></div>
+<div class="global-search"><span class="icon" id="searchIcon"></span><input aria-expanded="false" aria-label="Busca global" autocomplete="off" id="globalSearch" placeholder="Buscar automação, aplicação, processo ou documento…" type="search"/></div>
+<div class="top-actions"><button aria-label="Ajuda" class="icon-btn help" data-action="help" id="helpBtn"></button><button aria-label="Alternar tema" class="icon-btn" id="themeBtn"></button><button aria-label="Atualizar todas as fontes de dados" aria-live="polite" class="icon-btn global-refresh" data-action="sync-all" id="globalRefreshBtn" title="Atualizar todas as fontes"></button></div>
+</header>
+<aside aria-label="Navegação principal" class="sidebar" id="sidebar"></aside>
+<main class="main" id="main" tabindex="-1"><div class="container" id="view"></div></main>
+</div>
+<div aria-label="Resultados da busca" class="search-popover" id="searchPopover" role="dialog"></div>
+<div class="overlay" id="overlay"></div>
+<aside aria-labelledby="drawerTitle" aria-modal="true" class="drawer" id="drawer" role="dialog"><div class="drawer-head"><div><div class="eyebrow" id="drawerEyebrow">Detalhes</div><h2 id="drawerTitle" style="margin:3px 0 0"></h2></div><button aria-label="Fechar detalhes" class="icon-btn" id="drawerClose"></button></div><div class="drawer-body" id="drawerBody"></div><div class="drawer-foot"><button class="btn" data-action="close-drawer">Fechar</button></div></aside>
+<div aria-labelledby="diagramModalTitle" aria-modal="true" class="diagram-modal" id="diagramModal" role="dialog"><div class="diagram-modal-panel"><div class="diagram-modal-head"><div><div class="eyebrow">FLUXO CADASTRADO</div><h2 id="diagramModalTitle">Diagrama do processo</h2></div><div aria-label="Controles de zoom do diagrama" class="diagram-zoom-toolbar" role="toolbar"><button aria-label="Reduzir zoom em 10 por cento" class="diagram-zoom-button" data-action="diagram-zoom-out" title="Reduzir zoom">−</button><span aria-atomic="true" aria-live="polite" class="diagram-zoom-readout" id="diagramZoomReadout" role="status">100%</span><button aria-label="Ampliar zoom em 10 por cento" class="diagram-zoom-button" data-action="diagram-zoom-in" title="Ampliar zoom">+</button><button aria-label="Restaurar zoom para 100 por cento" class="btn small" data-action="diagram-zoom-reset">100%</button><button aria-label="Ajustar diagrama ao espaço disponível" class="btn small" data-action="diagram-zoom-fit">Ajustar</button><span class="diagram-zoom-help">Atalhos: +, −, 0, F</span></div><button aria-label="Fechar diagrama expandido" class="icon-btn" id="diagramModalClose"></button></div><div class="diagram-modal-body"><div aria-label="Diagrama expandido. Arraste para navegar pelo fluxo ou use a rolagem e o teclado." class="diagram-viewport" id="diagramViewport" tabindex="0"><div class="diagram-canvas" id="diagramCanvas"><div aria-live="polite" class="mermaid-card expanded" id="diagramModalBody"></div></div></div></div><div class="diagram-modal-foot"><span class="diagram-pan-instruction" id="diagramPanInstruction">Arraste para navegar pelo fluxo</span><button class="btn" data-action="view-expanded-mermaid-code">Ver código</button><button class="btn" data-action="close-diagram">Fechar</button></div></div></div>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+
+
+<script src="assets/mermaid-loader.js" type="module"></script><script src="app.js" defer></script></body>

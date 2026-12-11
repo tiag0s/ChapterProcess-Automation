@@ -1,0 +1,97 @@
+{
+  "routes": {
+    "home": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 6321
+    },
+    "automations": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 18937
+    },
+    "agents": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 9472
+    },
+    "processes": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 29583
+    },
+    "support-operation": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 14152
+    },
+    "support-incidents": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 13273
+    },
+    "support-requests": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 20580
+    },
+    "vms": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 7378
+    },
+    "applications": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 9147
+    },
+    "monitoring": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 23364
+    },
+    "indicators": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 12702
+    },
+    "governance": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 6719
+    },
+    "value-system": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 14029
+    },
+    "people": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 31124
+    },
+    "sources": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 10472
+    },
+    "documents": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 442
+    },
+    "about": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 596
+    },
+    "changelog": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 555
+    },
+    "prompt": {
+      "text": "DEMONSTRAÇÃO PÚBLICA · Todo o conteúdo é fictício. Nenhuma integração corporativa ou ",
+      "html_size": 570
+    }
+  },
+  "errors": [],
+  "console_errors": [],
+  "external_requests": [],
+  "checks": {
+    "mermaid_inline": 1,
+    "zoom_text": "110%",
+    "refresh_status": {
+      "kind": "success",
+      "message": "Todas as amostras fictícias foram recarregadas."
+    },
+    "mobile_diagram": true,
+    "responsive_scroll_width": {
+      "scroll": 390,
+      "viewport": 390
+    },
+    "all_mermaid_diagrams": "16/16 renderizados"
+  }
+}
